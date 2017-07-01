@@ -3,8 +3,9 @@
 How to quickly get started with ethereumjs-blockchain methods:
 
 
-1). Create a new directory . 
-2). Go to the directory from your terminal
+1). Create a new directory  
+2). Go to the directory from your terminal   
+  
 
 $ npm init -y . 
 $ npm install ethereumjs-blockchain --save . 
