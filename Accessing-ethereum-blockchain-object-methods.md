@@ -10,7 +10,7 @@ How to quickly get started with ethereumjs-blockchain methods:
 $ npm init -y  
 $ npm install ethereumjs-blockchain --save   
 
-3). Create a new index.js file
+3). Create a new index.js file  
 // Code and create your first blockchain object to access all methods 
 
 var jsBlockchain = require('ethereumjs-blockchain');
