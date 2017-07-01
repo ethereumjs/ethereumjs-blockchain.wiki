@@ -23,22 +23,22 @@ console.log(blockchain);
 
 If you use nodejs console, some of the following useful methods will also be available for interacting with the blockchain:
 
-blockchain.delBlock    
-blockchain.getBlock  
-blockchain.getBlocks                  
-**blockchain.getDetails**
-blockchain.getHead                    
-blockchain.iterator                   
-blockchain.putBlock                   
-blockchain.putBlocks
-blockchain.putDetails                 
-blockchain.putGenesis                 
-blockchain.selectNeededHashes         
-blockchain._initDone                  
-blockchain._initLock                  
-blockchain._putSemaphore              
-**blockchain.blockDb**
-blockchain.detailsDb                  
-blockchain.ethash                     
-blockchain.meta                       
-blockchain.validate
+* blockchain.delBlock    
+* blockchain.getBlock  
+* blockchain.getBlocks                  
+* blockchain.getDetails
+* blockchain.getHead                    
+* blockchain.iterator                   
+* blockchain.putBlock                   
+* blockchain.putBlocks
+* blockchain.putDetails                 
+* blockchain.putGenesis                 
+* blockchain.selectNeededHashes         
+* blockchain._initDone                  
+* blockchain._initLock                  
+* blockchain._putSemaphore              
+* blockchain.blockDb
+* blockchain.detailsDb                  
+* blockchain.ethash                     
+* blockchain.meta                       
+* blockchain.validate
