@@ -21,7 +21,7 @@ console.log(blockchain);
 
 
 
-If you use nodejs console, some of the following useful methods will also be available for interacting with the blockchain:
+**If you use nodejs console, some of the following useful methods will also be available for interacting with the blockchain:**
 
 * blockchain.delBlock    
 * blockchain.getBlock  
@@ -42,3 +42,6 @@ If you use nodejs console, some of the following useful methods will also be ava
 * blockchain.ethash                     
 * blockchain.meta                       
 * blockchain.validate
+
+
+// More to come...
